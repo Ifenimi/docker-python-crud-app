@@ -1,0 +1,134 @@
+[
+  {
+    "id": "tallest-man-ever",
+    "title": "The tallest man ever",
+    "category": "People",
+    "holder": "Robert Wadlow",
+    "achievement": "2.72 m (8 ft 11.1 in) tall",
+    "year": "1940",
+    "location": "Alton, Illinois, USA",
+    "description": "Robert Wadlow remains the tallest person for whom there is irrefutable documented evidence.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "fastest-100-metres",
+    "title": "Fastest 100 metres (men)",
+    "category": "Sport",
+    "holder": "Usain Bolt",
+    "achievement": "9.58 seconds",
+    "year": "2009",
+    "location": "Berlin, Germany",
+    "description": "Bolt set the world 100-metre record at the World Athletics Championships in Berlin.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "most-olympic-gold-medals",
+    "title": "Most Olympic gold medals by an individual",
+    "category": "Sport",
+    "holder": "Michael Phelps",
+    "achievement": "23 gold medals",
+    "year": "2004–2016",
+    "location": "Olympic Games",
+    "description": "The American swimmer won gold across four Olympic Games, from Athens to Rio.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "tallest-living-man",
+    "title": "Tallest living man",
+    "category": "People",
+    "holder": "Sultan Kösen",
+    "achievement": "2.51 m (8 ft 2.8 in) tall",
+    "year": "2009",
+    "location": "Ankara, Türkiye",
+    "description": "Kösen was measured by Guinness World Records in Ankara in February 2009.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "tallest-dog-ever",
+    "title": "Tallest dog ever",
+    "category": "Animals",
+    "holder": "Zeus",
+    "achievement": "1.118 m (3 ft 8 in) at the shoulder",
+    "year": "2011",
+    "location": "Michigan, USA",
+    "description": "The Great Dane was measured from the ground to the highest point of his shoulders.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "shortest-dog-ever",
+    "title": "Shortest dog ever",
+    "category": "Animals",
+    "holder": "Miracle Milly",
+    "achievement": "9.65 cm (3.8 in) tall",
+    "year": "2013",
+    "location": "Puerto Rico",
+    "description": "Milly, a Chihuahua, was measured from the ground to her withers.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "longest-cat-ever",
+    "title": "Longest domestic cat ever",
+    "category": "Animals",
+    "holder": "Stewie",
+    "achievement": "123 cm (48.5 in) long",
+    "year": "2010",
+    "location": "Reno, Nevada, USA",
+    "description": "The Maine Coon's length was measured from the tip of his nose to the tip of his tailbone.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "longest-fingernails",
+    "title": "Longest fingernails on a pair of hands (female)",
+    "category": "People",
+    "holder": "Lee Redmond",
+    "achievement": "A combined length of 8.65 m (28 ft 4.5 in)",
+    "year": "2008",
+    "location": "USA",
+    "description": "Redmond's nails were measured across both hands before they were accidentally lost in 2009.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "oldest-person-ever",
+    "title": "Oldest person ever",
+    "category": "People",
+    "holder": "Jeanne Calment",
+    "achievement": "122 years and 164 days",
+    "year": "1997",
+    "location": "Arles, France",
+    "description": "Calment's lifespan is the longest fully authenticated human lifespan on record.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "tallest-building",
+    "title": "Tallest building",
+    "category": "Engineering",
+    "holder": "Burj Khalifa",
+    "achievement": "828 m (2,717 ft) tall",
+    "year": "2010",
+    "location": "Dubai, United Arab Emirates",
+    "description": "The 163-storey skyscraper has held the tallest-building title since its opening.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "largest-rough-diamond",
+    "title": "Largest rough diamond",
+    "category": "History",
+    "holder": "The Cullinan Diamond",
+    "achievement": "3,106.75 carats",
+    "year": "1905",
+    "location": "Cullinan, South Africa",
+    "description": "The gem-quality rough diamond was discovered at the Premier Mine and later cut into several stones.",
+    "source": "Guinness World Records"
+  },
+  {
+    "id": "highest-standing-jump",
+    "title": "Highest standing jump (human)",
+    "category": "Sport",
+    "holder": "Christopher Spell",
+    "achievement": "1.346 m (4 ft 5 in)",
+    "year": "2019",
+    "location": "USA",
+    "description": "Spell set the standing jump record without a run-up, leaping over a bar from a stationary position.",
+    "source": "Guinness World Records"
+  }
+]

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <meta name="description" content="Discover remarkable world records. Search the collection or uncover one at random.">
+    <title>Record Atlas — Remarkable, by definition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Record Atlas home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span>record<span class="brand-light">atlas</span></span>
+        </a>
+        <span class="topbar-note"><span class="live-dot"></span> A collection of the extraordinary</span>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> THE UNBELIEVABLE IS REAL</p>
+            <h1 id="hero-title">Remarkable,<br><span>by definition.</span></h1>
+            <p class="hero-description">Biggest, fastest, first-ever — explore the people, animals and ideas that made history.</p>
+            <button class="surprise-button" id="surprise-button" type="button">
+              <span class="sparkle" aria-hidden="true">✳</span> Surprise me
+              <span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <div class="art-center">WOW<span>!</span></div>
+            <span class="art-star star-one">✳</span>
+            <span class="art-star star-two">✦</span>
+            <span class="art-caption">THINK YOU'VE<br>SEEN IT ALL?</span>
+          </div>
+          <div class="hero-footer"><span>01 — 12</span><span>SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span></div>
+        </section>
+
+        <section class="explore" aria-labelledby="explore-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION</p>
+              <h2 id="explore-title">Find your kind of <span>extraordinary.</span></h2>
+            </div>
+            <p class="record-count" id="record-count" aria-live="polite"></p>
+          </div>
+
+          <div class="toolbar">
+            <label class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <span class="visually-hidden">Search records</span>
+              <input id="search-input" type="search" placeholder="Search a record, a name, a place..." autocomplete="off">
+              <kbd>/</kbd>
+            </label>
+            <label class="category-select-label">
+              <span class="visually-hidden">Filter by category</span>
+              <select id="category-select">
+                <option value="">All categories</option>
+              </select>
+              <span class="select-chevron" aria-hidden="true">⌄</span>
+            </label>
+          </div>
+
+          <div class="record-grid" id="record-grid" aria-live="polite" aria-busy="true"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <span aria-hidden="true">◌</span>
+            <h3>No records found</h3>
+            <p>Try a different search or category.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <a class="brand footer-brand" href="/"><span class="brand-mark" aria-hidden="true">R</span><span>record<span class="brand-light">atlas</span></span></a>
+        <p>Curious minds, meet your match.</p>
+        <span>Independent demo · Not affiliated with Guinness World Records</span>
+      </footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
